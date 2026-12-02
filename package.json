@@ -42,7 +42,7 @@
     "glob": "15.0.0",
     "cross-spawn": "7.1.2",
     "minimatch": "^11.0.8",
-    "tar": "8.0.2"
+    "tar": "8.1.0"
   },
   "repository": {
     "type": "git",
