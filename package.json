@@ -41,7 +41,7 @@
     "esbuild": "0.28.2",
     "glob": "15.0.8",
     "cross-spawn": "7.1.2",
-    "minimatch": "^11.0.13",
+    "minimatch": "^11.0.18",
     "tar": "8.1.9"
   },
   "repository": {
